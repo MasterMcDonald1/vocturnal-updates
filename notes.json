@@ -1,5 +1,14 @@
 [
  {
+  "v": 23,
+  "d": "16 December",
+  "t": [
+   "Parts: Pitch is the note and its octaves; every other harmonic is in Formants",
+   "Feedback reports now say what happened to the last double-click playback and why blobs were read again",
+   "Every feature is now checked automatically before an update goes out"
+  ]
+ },
+ {
   "v": 22,
   "d": "16 December",
   "t": [
