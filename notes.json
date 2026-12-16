@@ -1,0 +1,128 @@
+[
+ {
+  "v": 21,
+  "d": "16 December",
+  "t": [
+   "Feedback has its own button in the top bar, in place of File",
+   "This list of what changed in each update",
+   "Moved notes break up less through r, l and m sounds",
+   "A safety net: a faulty sample can no longer reach the DAW as a click",
+   "While it reads or renders, one processor core is always left to the DAW",
+   "Feedback reports now say which editor sent them, and note any slow answers from the plugin"
+  ]
+ },
+ {
+  "v": 20,
+  "d": "16 December",
+  "t": [
+   "On computers with several cores, a new take is ready for its first edit sooner"
+  ]
+ },
+ {
+  "v": 19,
+  "d": "16 December",
+  "t": [
+   "Fixed: a click and a hole in the sound after splitting a blob and moving the two halves by different amounts",
+   "Timing edits stay local: only the blob you hold and the blobs touching it change. Ripple is off unless you turn it on",
+   "Reading and rendering are about one and a half times faster",
+   "Fewer missed notes at the very start and end of a take"
+  ]
+ },
+ {
+  "v": 18,
+  "d": "16 December",
+  "t": [
+   "Tracks: one window can work on any Vocturnal in the project, each named after its DAW track (needs the 16 December installer)"
+  ]
+ },
+ {
+  "v": 17,
+  "from": 14,
+  "d": "16 December",
+  "t": [
+   "Parts: the Pitch, Formants and Noise solos are stems that add up to the vocal",
+   "Pitch plays exactly the white lines; every other melodic sound is in Formants",
+   "Solo buttons in both Parts views, and the faint harmonics are drawn"
+  ]
+ },
+ {
+  "v": 13,
+  "d": "16 December",
+  "t": [
+   "While a vocal records in, only the new blobs fade in; the ones already there stay put",
+   "Setting: the view follows the playhead. Turn it off to stay where you are working",
+   "Steadier detection of quiet lines that follow loud ones"
+  ]
+ },
+ {
+  "v": 12,
+  "d": "16 December",
+  "t": [
+   "Vibrato: a changed rate lands in step with the note, and Depth and Even work cycle by cycle",
+   "Smart drift now reaches short passing notes"
+  ]
+ },
+ {
+  "v": 11,
+  "from": 10,
+  "d": "16 December",
+  "t": [
+   "Glide rebuilt around one control: the slide between two notes",
+   "A vibrato's rate is changed cycle by cycle"
+  ]
+ },
+ {
+  "v": 9,
+  "d": "16 December",
+  "t": [
+   "Fixed: Detect again cut the link to the DAW, so edits stopped being heard and saved",
+   "Fixed: second vowels and soft singing were read as consonants"
+  ]
+ },
+ {
+  "v": 8,
+  "from": 7,
+  "d": "16 December",
+  "t": [
+   "Double-click an empty part of the note area to hear the vocal by itself with the DAW stopped (needs the 16 December installer)",
+   "Band solo and Delta are heard through the DAW",
+   "Tremolo follows the vibrato's own cycles; Formant solo carries no pitch; By-harmonic cuts are drawn"
+  ]
+ },
+ {
+  "v": 6,
+  "d": "16 December",
+  "t": [
+   "Whole-vocal moving bands and a live analyser",
+   "Vibrato rate reworked",
+   "The DAW's fades at start and stop are no longer read as new audio",
+   "The play key no longer takes the keyboard away from the plugin"
+  ]
+ },
+ {
+  "v": 5,
+  "d": "15 December",
+  "t": [
+   "Whole-vocal tone: a real-time filter on the plugin's output"
+  ]
+ },
+ {
+  "v": 4,
+  "d": "15 December",
+  "t": [
+   "Space bar plays the DAW",
+   "Settings are kept between sessions",
+   "Send feedback from inside the plugin"
+  ]
+ },
+ {
+  "v": 3,
+  "d": "15 December",
+  "t": [
+   "Blobs appear while the DAW plays",
+   "Previews are heard through the DAW",
+   "The undo history is kept with the session",
+   "Updates arrive in the open window, no restart"
+  ]
+ }
+]
