@@ -1,5 +1,16 @@
 [
  {
+  "v": 22,
+  "d": "16 December",
+  "t": [
+   "Tracking in: the window no longer stands still each time new blobs arrive, and the playhead keeps moving",
+   "A take is read once. Opening the window again, or going to another track and back, shows it without detecting again",
+   "Fixed: a cut (or a join) could be undone by itself when the DAW's audio there was read again",
+   "Parts: Pitch is now the note's own line alone; every other harmonic, where the vowel sits, is in Formants",
+   "Breath and noise pulse less when a clean voice is pitched down"
+  ]
+ },
+ {
   "v": 21,
   "d": "16 December",
   "t": [
