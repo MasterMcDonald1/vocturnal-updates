@@ -1,5 +1,15 @@
 [
  {
+  "v": 24,
+  "d": "16 December",
+  "t": [
+   "With the new installer: closing the window no longer throws the page away. Open it again and everything is as you left it, with nothing loaded or detected again",
+   "Tracks are listed down the left when the project has two or more Vocturnals. The left dot picks the track to edit",
+   "With the new installer: the right dot shows another track's blobs in grey behind yours; double-click a grey blob to edit its track",
+   "With the new installer: the space bar reaches the DAW on Windows"
+  ]
+ },
+ {
   "v": 23,
   "d": "16 December",
   "t": [
