@@ -1,5 +1,12 @@
 [
  {
+  "v": 27,
+  "d": "16 December",
+  "t": [
+   "Under the hood: taking the voice apart now runs as compiled C code, the first step of moving the engine out of JavaScript. Results are the same, number for number"
+  ]
+ },
+ {
   "v": 26,
   "d": "16 December",
   "t": [
