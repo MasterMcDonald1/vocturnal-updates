@@ -1,5 +1,12 @@
 [
  {
+  "v": 29,
+  "d": "17 December",
+  "t": [
+   "Under the hood: the rest of reading a take (vowel resonances, pitch marks, the pitch line) now runs as compiled C code too. Pitch detection itself follows once its current rework is finished. Results are the same, number for number"
+  ]
+ },
+ {
   "v": 28,
   "d": "17 December",
   "t": [
