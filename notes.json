@@ -1,5 +1,13 @@
 [
  {
+  "v": 39,
+  "d": "17 December",
+  "t": [
+   "The controls drawn by the editor itself are now the normal way. If anything looks or behaves wrong, tick Settings > Old controls to go back, and tell us what it was",
+   "With drawn controls, a finger can now scroll the side panel and the menus on a phone or tablet"
+  ]
+ },
+ {
   "v": 38,
   "d": "17 December",
   "t": [
