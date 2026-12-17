@@ -1,5 +1,12 @@
 [
  {
+  "v": 37,
+  "d": "17 December",
+  "t": [
+   "Under the hood: the last parts of pitch detection that worked on the sound itself (how rough a voice is, notes read an octave too high, short slips to a wrong octave, the octave repair's look at the signal) now run as compiled C code. Results are the same, number for number"
+  ]
+ },
+ {
   "v": 36,
   "d": "17 December",
   "t": [
