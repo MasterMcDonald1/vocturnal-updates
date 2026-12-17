@@ -1,5 +1,12 @@
 [
  {
+  "v": 36,
+  "d": "17 December",
+  "t": [
+   "Under the hood: the part of an edit that carries breath, consonants and rough stretches (the grain engine) now runs as compiled C code, about three times faster for that part. Every sample is the same as before"
+  ]
+ },
+ {
   "v": 35,
   "d": "17 December",
   "t": [
