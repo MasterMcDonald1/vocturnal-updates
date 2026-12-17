@@ -1,5 +1,13 @@
 [
  {
+  "v": 42,
+  "d": "17 December",
+  "t": [
+   "How blobs look is now a choice: Settings > Blob style. Full colour is the look blobs always had, and is what you get unless you change it. Dark middle keeps the vowel colour along the top and bottom edge and fades to black along the middle; a selected blob is the full colour",
+   "The pitch line is black with a white border again on Full colour, and white with a black border on Dark middle"
+  ]
+ },
+ {
   "v": 41,
   "d": "17 December",
   "t": [
