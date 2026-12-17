@@ -1,5 +1,13 @@
 [
  {
+  "v": 30,
+  "d": "17 December",
+  "t": [
+   "Pitch detection reaches lower and higher: voices down to about 46 Hz (it stopped at 60) and notes up to 1400 Hz (it stopped at 1000)",
+   "Reading a take takes a little longer for now; that comes back when pitch detection moves to compiled code, which is next"
+  ]
+ },
+ {
   "v": 29,
   "d": "17 December",
   "t": [
