@@ -1,5 +1,12 @@
 [
  {
+  "v": 38,
+  "d": "17 December",
+  "t": [
+   "New in Settings: Drawn controls (preview). When it is on, every button, slider, menu and panel is drawn by the editor itself instead of by the web page. It should look and behave exactly as before; it is the first step towards a plugin window with no web page in it. Known differences: no blur behind Settings, and the Tab key does not move between controls. Switch it off again in the same place"
+  ]
+ },
+ {
   "v": 37,
   "d": "17 December",
   "t": [
