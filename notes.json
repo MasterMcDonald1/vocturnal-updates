@@ -1,5 +1,13 @@
 [
  {
+  "v": 32,
+  "d": "17 December",
+  "t": [
+   "Under the hood: more of pitch detection (settling the octave of rough notes, and choosing the pitch path) runs as compiled C code. Results are the same, number for number",
+   "A new pitch model from the training side is in the engine but switched off; nothing sounds different"
+  ]
+ },
+ {
   "v": 31,
   "d": "17 December",
   "t": [
