@@ -1,5 +1,12 @@
 [
  {
+  "v": 34,
+  "d": "17 December",
+  "t": [
+   "Under the hood: the vowel model now also exists as compiled C code inside the editor, checked answer for answer against the one in use. Nothing sounds different"
+  ]
+ },
+ {
   "v": 33,
   "d": "17 December",
   "t": [
