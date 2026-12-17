@@ -1,5 +1,14 @@
 [
  {
+  "v": 44,
+  "d": "17 December",
+  "t": [
+   "Nothing should look or behave differently. Under the surface, the last piece of this stage: the buttons, knobs, menus and text are no longer web page elements that the editor draws over, they are the editor's own. The only web parts left are the pictures of the blobs and the vowel map, and the boxes you type in",
+   "Settings > Old controls now takes effect the next time the editor opens",
+   "If anything is out of place or does not respond, tell us"
+  ]
+ },
+ {
   "v": 43,
   "d": "17 December",
   "t": [
