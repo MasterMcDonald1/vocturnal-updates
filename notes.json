@@ -1,5 +1,17 @@
 [
  {
+  "v": 28,
+  "d": "17 December",
+  "t": [
+   "Space bar: a quick second press is no longer dropped. With the new installer, on a Mac the key goes straight to the DAW without passing through the editor",
+   "The playhead keeps closer step with the DAW (needs the new installer)",
+   "Dragging a blob lands it on the nearest semitone. Hold Option (Mac) or Alt to move it freely. Snap and Multi are gone from the top row",
+   "Glide: only with the Pitch tool, only from the end of the blob the glide leaves, and with its own pointer",
+   "Tools are square buttons; the pitch line is thinner; silence between notes is a hairline; no diamonds on the split lines",
+   "Track list: the toggle is always there; the grey preview of another track shows its real blob shapes once that track has been prepared; the drop-down in the top bar is gone"
+  ]
+ },
+ {
   "v": 27,
   "d": "16 December",
   "t": [
