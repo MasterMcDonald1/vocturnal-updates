@@ -1,5 +1,12 @@
 [
  {
+  "v": 31,
+  "d": "17 December",
+  "t": [
+   "Under the hood: the first half of pitch detection now runs as compiled C code, which wins back most of the extra time the wider pitch range cost. Results are the same, number for number"
+  ]
+ },
+ {
   "v": 30,
   "d": "17 December",
   "t": [
