@@ -1,5 +1,12 @@
 [
  {
+  "v": 43,
+  "d": "17 December",
+  "t": [
+   "Nothing should look or behave differently. Under the surface the editor now also works out by itself where every control and every line of text sits, instead of asking the browser: the biggest step so far towards the plugin having its own window. If anything is out of place, tell us (Settings > Old controls still goes back)"
+  ]
+ },
+ {
   "v": 42,
   "d": "17 December",
   "t": [
