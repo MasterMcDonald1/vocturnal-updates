@@ -1,5 +1,20 @@
 [
  {
+  "v": 25,
+  "d": "16 December",
+  "t": [
+   "Tools: press and slide to pick a tool; a tool's other forms open under it a moment after the press. Names no longer sit beside the icons; rest the pointer to see one",
+   "Smaller top bars, so the note area is bigger. The take preview is now under the notes, with the follow-the-playhead switch at its right end",
+   "The pitch line is black with a white border; selected blobs light up; unpitched sound is drawn with thin dark lines",
+   "Everything between the blobs is drawn, however quiet",
+   "Split: lines stand only where two blobs meet, are easier to grab, and no words pop up",
+   "Glide: grab it from the start of the next blob or the space between two rows too, and at a blob that ends in an s or a t. The Pitch tool shows every glide in amber",
+   "Glide, tighter: where two pieces sit on the same pitch, the line between them now straightens onto the notes (it did nothing there before)",
+   "Tracks: going back to a track you already opened in this window is instant, with nothing read again. A Tracks button sits left of Notes",
+   "The Effort view is put away for now"
+  ]
+ },
+ {
   "v": 24,
   "d": "16 December",
   "t": [
