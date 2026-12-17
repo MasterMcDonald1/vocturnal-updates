@@ -1,5 +1,16 @@
 [
  {
+  "v": 33,
+  "d": "17 December",
+  "t": [
+   "Vibrato Depth is now a plain scaling: every cycle keeps its own shape and unevenness, and a small move of the slider is a small change. Before, touching it rebuilt the whole vibrato",
+   "New on the Vibrato tool: Even. It pulls the vibrato toward an even one (the same depth and speed in every cycle, a plain swing at 100%). At 0% the vibrato stays as sung",
+   "Smart drift now only takes the wander out of the line. It leaves the vibrato alone; use Even for that",
+   "Rate on a short vibrato no longer thins it at both ends",
+   "With the new installer on a Mac: the space bar reaches the DAW without the plugin window losing the keyboard; a window can no longer open empty and grey; a page that has stopped responding is replaced by itself"
+  ]
+ },
+ {
   "v": 32,
   "d": "17 December",
   "t": [
