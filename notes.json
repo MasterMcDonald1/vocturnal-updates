@@ -1,5 +1,14 @@
 [
  {
+  "v": 26,
+  "d": "16 December",
+  "t": [
+   "One shared store for every Vocturnal in the project (needs the new installer): a recording is read and taken apart once, and every window finds the result, also after the DAW is restarted",
+   "While a window is open, the other tracks are made ready in the background, so the first click on a track has nothing to work out",
+   "Detect again always reads afresh"
+  ]
+ },
+ {
   "v": 25,
   "d": "16 December",
   "t": [
