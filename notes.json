@@ -1,5 +1,12 @@
 [
  {
+  "v": 35,
+  "d": "17 December",
+  "t": [
+   "Under the hood: rebuilding a moved or reshaped note from its harmonics (pitch, vowel, model, EQ and timing edits) now runs as compiled C code. Every sample is the same as before"
+  ]
+ },
+ {
   "v": 34,
   "d": "17 December",
   "t": [
