@@ -1,5 +1,14 @@
 [
  {
+  "v": 41,
+  "d": "17 December",
+  "t": [
+   "Blobs have a new look: the vowel colours sit along the top and bottom edge and ease into a dark shade of the same colour towards the middle. A selected blob is the full colour all through, so what is selected stands out more",
+   "The pitch line is white with a black border (it was black with a white border)",
+   "The vowel names above the blobs are off to begin with. Settings > Vowel names above the blobs brings them back"
+  ]
+ },
+ {
   "v": 40,
   "d": "17 December",
   "t": [
