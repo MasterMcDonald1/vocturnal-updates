@@ -1,5 +1,15 @@
 [
  {
+  "v": 47,
+  "d": "17 December",
+  "t": [
+   "Speed: working out a moved note is as quick again as before the last update, where it took about twice as long (not 7 times, as that note said: that was measured on a kind of render the editor does not use)",
+   "Nothing about the sound has changed. On our test recordings every sample comes out the same as in the last update",
+   "Opening a recording for the first time still takes longer than it used to, up to about twice as long: the new way of moving pitch measures clicks and hard consonants more than once. Each recording is also read once more after this update",
+   "Still to come: one part of the new way of moving pitch, breath and consonants left exactly where they are in the recording, is not in the editor yet. The last note did not say so"
+  ]
+ },
+ {
   "v": 46,
   "d": "17 December",
   "t": [
