@@ -1,5 +1,16 @@
 [
  {
+  "v": 49,
+  "d": "18 December",
+  "t": [
+   "One rule for breath, consonants and grit, whichever tool you use. Move a note's pitch, move its vowel or give it a Contour EQ: the noise part of the voice now keeps its place in the recording in all three and is never moved in pitch",
+   "A vowel move and a Contour EQ still change the tone of that noise where they are meant to, but on the spot. Before, both sent it through the pitch move as well",
+   "Vowel moves take their new sound from this track's own notes first. Notes from the Profile's other takes are used only when this track has too little of that vowel",
+   "Not merged yet: where a note's timing is moved, its breath and consonants are handled as before",
+   "Each recording is read once more after this update. If a vowel move or an EQ sounds different around consonants and breaths, tell us where"
+  ]
+ },
+ {
   "v": 48,
   "d": "17 December",
   "t": [
