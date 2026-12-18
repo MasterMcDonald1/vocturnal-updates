@@ -1,5 +1,17 @@
 [
  {
+  "v": 54,
+  "d": "18 December",
+  "t": [
+   "The plugin no longer throws blobs and edits away when the same audio comes in again a few samples early or late. Before, it took that for new singing and read the take again. If it still reads a take again that you did not change, send feedback straight after: the report now says what it found",
+   "Space bar: after using a list or a text field, or a click in the track list, the key could go through the editor instead of straight to the DAW. A press anywhere else now gives the key back to the DAW. If it happens again, send feedback: the report says what was holding the key",
+   "Fixed: the track list. It did not open and its button did nothing, and the button could vanish for a few seconds while the plugin was busy. With more than one track the list shows by itself again; the button beside the tools hides it and brings it back",
+   "Match no longer needs the lead to have been open in the window. Pick the lead with its square in the track list and press Match: the plugin reads the lead itself, without showing it",
+   "Match always uses the lead as it stands now, with the edits made to it in any window",
+   "Reading a lead for the first time takes a moment (Reading… shows in the Match tab). After that it is kept ready until it changes"
+  ]
+ },
+ {
   "v": 53,
   "d": "18 December",
   "t": [
