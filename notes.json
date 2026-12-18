@@ -1,5 +1,21 @@
 [
  {
+  "v": 53,
+  "d": "18 December",
+  "t": [
+   "New: Match. A double or a harmony can be lined up with its lead. With the take on screen, click the small square beside the lead's name in the track list, then press Match in the new Match tab",
+   "Match moves timing, pitch, vibrato and drift, level, consonant level and, if you raise its dial, vowels. Each has its own dial. Tightness sets how much of each note may change length",
+   "Timing keeps consonants and the starts and ends of notes as they were sung and slides them whole. Only the steady middle of a note is made longer or shorter",
+   "It tells a double from a harmony by the notes themselves. A harmony is brought to the notes of the harmony it was aiming for, in the key set in Session. The Auto, Double and Harmony buttons overrule it",
+   "Everything Match does is an ordinary edit of the blobs. Undo takes it back. A right click on a blob has Undo match on this blob. A blob you change by hand afterwards is left alone when you press Match again. With several blobs picked, only those are matched",
+   "The lead must have been open once in the same window: click it in the track list, then click back to the take",
+   "New: inner handles. With the Time tool, a matched blob shows two small handles around its steady middle. Drag one to move where the middle starts or ends. A right click on any blob has Add inner handles and Remove inner handles",
+   "Moved notes sound different: a blob moved in time without being stretched now keeps the recording's own consonants, breath and air, moved as they are. Before, they were rebuilt. In a blind test of six clips no difference was heard between this and the recording itself laid in",
+   "Fixed: after a change of timing, a short stretch could play the unedited recording for a moment while the plugin was still working the change out",
+   "Match has not been run inside a DAW by us yet. Tell us how it sounds on your stacks, and where it gets a harmony or a word wrong"
+  ]
+ },
+ {
   "v": 52,
   "d": "18 December",
   "t": [
