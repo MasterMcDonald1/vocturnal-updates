@@ -1,5 +1,12 @@
 [
  {
+  "v": 59,
+  "d": "18 December",
+  "t": [
+   "A change made to a track from another plugin's window (through the track list) is no longer lost when that track's own plugin window is opened afterwards. The window that comes back now asks the plugin first and takes the newer state"
+  ]
+ },
+ {
   "v": 58,
   "d": "18 December",
   "t": [
