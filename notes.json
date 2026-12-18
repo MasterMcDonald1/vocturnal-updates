@@ -1,5 +1,14 @@
 [
  {
+  "v": 57,
+  "d": "18 December",
+  "t": [
+   "Going back to a track no longer loads it again. With four or more tracks, the one you had visited longest ago was thrown out a moment before it was opened, every time. That is fixed: every track you have opened stays ready, within a memory limit",
+   "Switching to and from a long take is quicker: part of its session was being worked out again on every switch and every save",
+   "Feedback reports now list the last track switches and, when a track had to be loaded, why"
+  ]
+ },
+ {
   "v": 56,
   "d": "18 December",
   "t": [
