@@ -1,5 +1,16 @@
 [
  {
+  "v": 48,
+  "d": "17 December",
+  "t": [
+   "Moved notes sound different again, and this is the part the last note said was still to come: when a note's pitch is moved, its breath, consonants and mouth noise now stay exactly as they are in the recording, sample for sample, instead of being moved along with the pitch. Only the sung tone moves",
+   "The air above 10 kHz keeps its place too, and its pulsing is matched to the new pitch",
+   "Where it does not apply yet: on a blob whose vowel is moved, on a note with an EQ or an ess cut, and where a note's timing is moved. There breath and consonants are handled as before",
+   "Working out a moved note takes a little longer than in the last update: about a tenth more, and about a third more the first time a note is moved",
+   "Each recording is read once more after this update. If moved notes sound better or worse around consonants and breaths, tell us where"
+  ]
+ },
+ {
   "v": 47,
   "d": "17 December",
   "t": [
