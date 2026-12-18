@@ -1,5 +1,16 @@
 [
  {
+  "v": 51,
+  "d": "18 December",
+  "t": [
+   "Slowed notes sound different around hard consonants: when a take is slowed a lot, a hard consonant (a b, a t, a k) could come out twice or pop. Each one is now passed once. This was chosen by ear in a blind test",
+   "Moved notes sound different: how much the lowest part of the tone rises or falls with a move is now read at each note's own pitch. For low notes a single moved note changes more than before and a whole line moved together changes less; notes above about 370 Hz no longer get this change",
+   "That amount is also learned from the voice: from the track's Profile, or from the track's own take when no Profile is chosen. It updates by itself as takes are tracked in",
+   "Working out a slowed or sped-up stretch takes a little longer than before",
+   "If a slowed consonant or a moved note sounds worse than in the last update, tell us where"
+  ]
+ },
+ {
   "v": 50,
   "d": "18 December",
   "t": [
