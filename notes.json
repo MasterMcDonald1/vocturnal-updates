@@ -1,5 +1,20 @@
 [
  {
+  "v": 56,
+  "d": "18 December",
+  "t": [
+   "With plugin level 17: opening a track sends the plugin only the blocks it does not already hold, instead of everything edited",
+   "The track list stays open until you press its button again; a click somewhere else no longer closes it",
+   "The track list and the side panel can be made wider or narrower: pull the line at their edge. Double-click the line to put it back",
+   "Shift-click names in the track list to choose several tracks. The lead square then sets the lead for all of them, and Match works through them one after the other",
+   "With plugin level 17: the window can be resized by its bottom right corner, or to a set size in Settings",
+   "Switching tracks and opening the plugin no longer work a track out again. What the plugin made from your edits is now kept for every window, beside the reading: opening a track that has not changed renders nothing and sends nothing to the plugin again",
+   "After an edit only the part you changed is rendered, also on a track you have just switched to",
+   "The first time each track is opened after this update it is still rendered once, and kept from then on",
+   "Feedback reports say how each opening went: found or not, how long it took, and how much had to be rendered"
+  ]
+ },
+ {
   "v": 55,
   "d": "18 December",
   "t": [
