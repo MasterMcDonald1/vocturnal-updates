@@ -1,5 +1,16 @@
 [
  {
+  "v": 46,
+  "d": "17 December",
+  "t": [
+   "Moved notes sound different: the engine now moves a note's pitch the way that came out most natural in listening tests against a singer's real takes at the other pitch. A whole line moved by the same amount is treated as a change of key; a single note nudged inside its phrase is barely touched in tone",
+   "Vowel changes now go by the singer: a blob moved on the vowel map takes its new sound from the notes where this singer really sang that vowel, in this track or in the track's Profile",
+   "The older pitch adaptation is off; its control is still under Adapt",
+   "For now a moved note takes about 7 times longer to work out than before. Each recording is also read once more after this update",
+   "If a moved note or a vowel change sounds worse than before, tell us which"
+  ]
+ },
+ {
   "v": 45,
   "d": "17 December",
   "t": [
