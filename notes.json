@@ -1,5 +1,17 @@
 [
  {
+  "v": 52,
+  "d": "18 December",
+  "t": [
+   "Playing from inside the plugin (a double click on an empty part) is smooth again: its playhead had been creeping and jumping",
+   "New keys: Command (or Ctrl) with the down and up arrows makes the rows taller and flatter; with the right and left arrows it zooms in and out in time",
+   "The take preview at the bottom: drag either side of its window to make the view wider or narrower, and Command (or Ctrl) + scroll over it zooms",
+   "Shift + scroll moves sideways a little less far than it did",
+   "New setting, Split tool: cut with a double click, with no preview line. Off by default: one click cuts, as before",
+   "With the new plugin installer the grid follows your project's tempo: bars and beats where your DAW has them. With the older plugin the grid stays in seconds. A song whose tempo changes is drawn with the tempo at the playhead"
+  ]
+ },
+ {
   "v": 51,
   "d": "18 December",
   "t": [
