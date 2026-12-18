@@ -1,5 +1,18 @@
 [
  {
+  "v": 50,
+  "d": "18 December",
+  "t": [
+   "The playhead follows your DAW's playhead while the DAW is stopped as well: put the DAW's playhead somewhere and the plugin's goes there. A place you pick inside the plugin stays until the DAW's playhead is moved again",
+   "If the plugin's playhead does not follow while stopped, your DAW is not telling a stopped plugin where its playhead is. Tell us which DAW that is",
+   "Profile is a tab of the side panel now, beside Session, Contour and Vowel. It is no longer in Settings",
+   "Consonants and breaths, the grey pieces between blobs, can be picked like blobs: click one, Shift-click for more. Drag one up or down with the Main or Level tool to make it louder or quieter, or use the Level slider. Double-click or right-click it to put its level back",
+   "A double click on or beside a consonant no longer joins the two blobs either side of it. Two blobs with a consonant between them are joined from the right-click menu (Join with next). A double click on the line where two blobs touch still joins them",
+   "Consonants and breaths have a new look: fine upright lines inside a thin outline that runs straight into the blob beside it, with rounded ends",
+   "Blobs and the pitch line are drawn smoother: each is a curve through its readings, where the blob outline used to move in steps and the pitch line in straight pieces. The readings themselves are the same"
+  ]
+ },
+ {
   "v": 49,
   "d": "18 December",
   "t": [
