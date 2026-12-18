@@ -1,5 +1,15 @@
 [
  {
+  "v": 45,
+  "d": "17 December",
+  "t": [
+   "New: voice Profiles. The editor now takes a reading of each vocal by itself (range, levels, grit, vibrato, how notes start and end, consonants, breaths) and can gather the readings of one singer in a Profile. Open it from Settings, or from the round button beside the track's name in the track list",
+   "A track starts with no Profile. Choose one or make a new one, and that track's reading goes into it; go back to None and it comes out again. A Profile can have a name and a picture, and can be exported as a file and imported",
+   "A Profile holds no audio and stays on this computer. Keeping Profiles between sessions needs the new plugin installer; with the older plugin a Profile lasts until the DAW closes",
+   "Nothing in the sound uses a Profile yet"
+  ]
+ },
+ {
   "v": 44,
   "d": "17 December",
   "t": [
