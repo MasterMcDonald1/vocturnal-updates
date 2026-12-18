@@ -1,5 +1,14 @@
 [
  {
+  "v": 55,
+  "d": "18 December",
+  "t": [
+   "Needs the new plugin installer: selecting a track on and off no longer makes the plugin take its vocal for new audio. Logic arms the selected track for recording and moves its position by some samples; the plugin read the take again, could drop edits, and played the untouched recording for a pass. The plugin now finds that move and follows it",
+   "Without the new installer that still happens. Editor 54 keeps your blobs and edits only when the move is a few samples",
+   "Feedback reports now say whether the plugin is following such a move, and by how many samples"
+  ]
+ },
+ {
   "v": 54,
   "d": "18 December",
   "t": [
