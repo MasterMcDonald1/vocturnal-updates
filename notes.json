@@ -1,5 +1,15 @@
 [
  {
+  "v": 58,
+  "d": "18 December",
+  "t": [
+   "Switching to a track you have already opened in this window now puts it on screen at once, with the click. The plugin is asked its questions afterwards instead of before, and the editor no longer goes empty in between",
+   "Leaving a track no longer waits for it to finish what it was doing, unless it holds an edit of yours that the plugin does not have yet. A track is kept ready whether or not it had finished",
+   "A click on another track while a switch is under way is no longer dropped",
+   "Feedback reports say for each switch how long it took to be on screen"
+  ]
+ },
+ {
   "v": 57,
   "d": "18 December",
   "t": [
