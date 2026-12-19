@@ -1,5 +1,16 @@
 [
  {
+  "v": 64,
+  "d": "18 December",
+  "t": [
+   "Loading, rebuilt. A take is now as long as its singing. Before, every take carried a hidden minute of silence in front of it, so a 14 second take was handled as 74 seconds, in memory and in every step of loading",
+   "With plugin level 20: playing the song where a track has nothing on it no longer makes its take longer. Before, that silence was counted, and a 14 second take could be opened as a 12 minute one",
+   "With plugin level 20: the editor stays loaded when you close the plugin window, on Mac and on Windows. Before, it was put away each time and often had to start from nothing and load every track again the next time a window opened",
+   "The editor uses about half the memory it did for the same session",
+   "Sessions saved by earlier editors open as they were: every blob in its place, with its edits"
+  ]
+ },
+ {
   "v": 63,
   "d": "18 December",
   "t": [
