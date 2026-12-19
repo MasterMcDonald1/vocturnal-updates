@@ -1,5 +1,14 @@
 [
  {
+  "v": 74,
+  "d": "19 December",
+  "t": [
+   "Several tracks at once, clearer: tracks shown in colour behind the one you edit are now their coloured outlines and pitch lines, with no colour inside, so the edited track is the only one filled in",
+   "Where your edited blobs sit over other tracks, those tracks are hidden and you see the grid through your blobs, with a soft frosted blur of what lies behind",
+   "Tracks shown in grey now look like grey blobs. Their pitch lines are off; turn them on in Settings with Pitch lines of grey tracks"
+  ]
+ },
+ {
   "v": 73,
   "d": "19 December",
   "t": [
