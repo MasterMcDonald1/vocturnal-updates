@@ -1,5 +1,24 @@
 [
  {
+  "v": 61,
+  "d": "18 December",
+  "t": [
+   "Match now brings a take the whole way to the lead's pitch when it was sung or recorded a tone or less away from it, for example a take recorded two semitones down. Before, such a take was kept two semitones below as if it were a harmony, and with Double chosen it was not moved at all",
+   "With Double chosen, every blob goes to the lead's note however far away it is"
+  ]
+ },
+ {
+  "v": 60,
+  "d": "18 December",
+  "t": [
+   "With plugin level 18: press the corner of the window for its sizes (they are no longer in Settings), or pull it as before. The window starts larger, and remembers the size you leave it at for every track",
+   "With plugin level 18: one editor for all your tracks. Opening the plugin on another track now brings the same editor into that window, with every track it has already loaded, instead of starting a new one that loads everything again",
+   "Two plugin windows open at the same time still work separately, each with its own editor",
+   "If the plugin itself is older than the newest installer, the editor now says so beside its name, with both level numbers. The editor updates by itself; the plugin only changes when an installer is run",
+   "The version shown beside the name now includes the editor's number and the plugin's level, so it is plain which update is running"
+  ]
+ },
+ {
   "v": 59,
   "d": "18 December",
   "t": [
