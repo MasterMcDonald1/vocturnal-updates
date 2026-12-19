@@ -1,5 +1,14 @@
 [
  {
+  "v": 73,
+  "d": "19 December",
+  "t": [
+   "Track list: press a blob button and drag up or down over the others to switch them all the same way, as Mute and Solo do in Logic",
+   "Wide colour: on a screen that can show it (nearly every Mac), the blobs are now drawn in the wider Display P3 range, so their colours are deeper and more vivid than the rest of the plugin. On other screens they look as before",
+   "Consonants and breaths now have the same soft satin finish as the blobs: a little lighter at the top, a little darker at the bottom"
+  ]
+ },
+ {
   "v": 72,
   "d": "19 December",
   "t": [
