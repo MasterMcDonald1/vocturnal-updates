@@ -1,5 +1,13 @@
 [
  {
+  "v": 72,
+  "d": "19 December",
+  "t": [
+   "A selected blob now fills in with its own colours and keeps its coloured outline. The white border, the pale wash and the glow around selected blobs are gone",
+   "The border around consonants and breaths now sits on their edge, as a blob's does, so the two are the same thickness"
+  ]
+ },
+ {
   "v": 71,
   "d": "19 December",
   "t": [
