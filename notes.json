@@ -1,5 +1,14 @@
 [
  {
+  "v": 71,
+  "d": "19 December",
+  "t": [
+   "A new look for the blobs: each blob is drawn as an outline in its vowel colours, with the same colours faintly inside, and a soft satin finish, a little lighter at the top and a little darker at the bottom. A selected blob fills in with its colours",
+   "The Filled and Hollow choices are gone from Settings: this is now the one look. The pitch line is white unless Black is chosen in Settings",
+   "The border around consonants and breaths is now as thick as a blob's outline"
+  ]
+ },
+ {
   "v": 70,
   "d": "19 December",
   "t": [
