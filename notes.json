@@ -1,5 +1,12 @@
 [
  {
+  "v": 75,
+  "d": "19 December",
+  "t": [
+   "The frosted blur inside your blobs now works on every Mac: where the system's own blur draws sharp, the plugin blurs by itself"
+  ]
+ },
+ {
   "v": 74,
   "d": "19 December",
   "t": [
