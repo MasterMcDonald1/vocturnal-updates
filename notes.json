@@ -1,5 +1,21 @@
 [
  {
+  "v": 63,
+  "d": "18 December",
+  "t": [
+   "Updates now arrive when you open the plugin window. With one editor for every track the editor stays alive as long as the DAW does, and it only took a newer editor when a new one was made, so an update could be out for hours without reaching you",
+   "Feedback reports say what the last Match did: what it took the take for, how many blobs it changed and how far they were from the lead"
+  ]
+ },
+ {
+  "v": 62,
+  "d": "18 December",
+  "t": [
+   "Window sizes at the corner: Medium is the size the plugin always had, Large is a little more, and the last one fills the screen. None is larger than the screen has room for",
+   "With plugin level 19: the window starts at Medium and from then on opens at the size you last chose, on every track. Before, each track's plugin came up at whatever size the DAW had kept for it"
+  ]
+ },
+ {
   "v": 61,
   "d": "18 December",
   "t": [
