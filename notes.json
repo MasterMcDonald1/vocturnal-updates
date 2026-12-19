@@ -1,5 +1,15 @@
 [
  {
+  "v": 70,
+  "d": "19 December",
+  "t": [
+   "Clicking a track for the first time no longer shows an empty editor with its buttons greyed out and then fades the blobs in. Each track is now read behind the one on screen while the plugin is idle, so its blobs and pitch line are there in the same moment as the click",
+   "Going to a track for the first time now keeps the same place in the song and the same zoom, as going back to a track always did",
+   "Undo and redo now cover more. Setting or clearing a track's reference is a step, and so is every setting of the session: key and scale, voice size, the vowel, sound, adapt and consonant settings. One step for a whole drag of a dial",
+   "The blinking reference square is now exactly the size of the square it stands in for"
+  ]
+ },
+ {
   "v": 69,
   "d": "19 December",
   "t": [
