@@ -1,5 +1,16 @@
 [
  {
+  "v": 68,
+  "d": "19 December",
+  "t": [
+   "Track list: a track is now picked by clicking anywhere on its row, at its full height. Before, only the line of its name answered",
+   "Track list: Shift-click now shows the blobs of every track between the one you click and the one highlighted last. Command-click still adds or removes one track at a time",
+   "Tracks that show their blobs now show their pitch lines as well",
+   "Profile tab: a small vowel map shows how much of the map this voice has filled. Bright cells are densely filled, dim ones loosely, grey ones not yet",
+   "Profile tab: the list of takes is closed until you open it"
+  ]
+ },
+ {
   "v": 67,
   "d": "19 December",
   "t": [
