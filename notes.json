@@ -1,5 +1,15 @@
 [
  {
+  "v": 69,
+  "d": "19 December",
+  "t": [
+   "The Tracks button, the Match tab and the size grip are there the moment the plugin opens, like every other button. Before, they appeared a moment later",
+   "Reference squares in the track list: click a track's square and it blinks, then click the track to match it to. With several tracks highlighted they all blink and all get the same reference. Click a blinking square again, or press Escape, to put it away",
+   "Right-click a reference square for the list of tracks. No reference is now at the top of that list, and the line of text above it is gone",
+   "Tracks in the list no longer light up under the pointer"
+  ]
+ },
+ {
   "v": 68,
   "d": "19 December",
   "t": [
