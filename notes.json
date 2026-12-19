@@ -1,5 +1,17 @@
 [
  {
+  "v": 67,
+  "d": "19 December",
+  "t": [
+   "The Profile tab, redone. The singer's name is the title: click it to choose another singer, make a new one or rename. Under it, the range on a small keyboard, three figures, and what has been learned so far. Every measurement is still there under All measurements",
+   "Save Files: a new switch on each Profile. Off, as before, no recording is kept, only measurements of the voice. On, each track's take is saved in the Profile as well, on this computer only, the next time that track is open. Turn it off and, after one question, the saved recordings are deleted",
+   "Export now opens a small card with its ticks. A Profile that saves files has one more, Recordings, which is off every time. Opening a file that holds recordings asks whether to keep them or leave them out",
+   "For training: a file made for machine learning, to teach Vocturnal's own tuning tools how real voices behave. It is never for an AI voice generator. It shows what is in the file and what it is used for, and asks you to agree first. It holds no recording, no name, and nothing that says when or in what order notes were sung",
+   "Each take now leaves more behind for the vowel section: short sketches of how its notes start and end. Nothing in the sound uses them yet, so nothing sounds different",
+   "Each track is read once more for its Profile the first time it opens after this update"
+  ]
+ },
+ {
   "v": 66,
   "d": "19 December",
   "t": [
