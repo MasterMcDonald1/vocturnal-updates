@@ -1,5 +1,19 @@
 [
  {
+  "v": 66,
+  "d": "19 December",
+  "t": [
+   "A new track list. On the right of each track, two switches: grey behind, or its blobs in full colour, with a white outline on the one that is on. Shift-click a name to show its blobs too",
+   "Click a name to edit that track: the track you leave takes on what the new one showed, so going to a grey track turns the one you left grey",
+   "On the left of each track, what it is matched to: a lead has a coloured square, and a line in its colour runs to each track matched to it. Click there to choose a track's reference. A track has one reference; a lead can have any number of tracks, and a matched track can be a lead itself",
+   "References are now saved with the project. Before, they were forgotten whenever the editor restarted",
+   "Double-click a blob of a track that is showing its blobs, or a grey one, to edit that track",
+   "The Match tab, rearranged: what to match to at the top, the dials grouped by what they change, and Undo match beside Match. Nothing is counted after a match; a line shows only when something was left alone. The Vibrato dial is gone: a matched blob follows the lead's pitch line, vibrato included",
+   "The right-click menu on a blob showed only its first line. Fixed",
+   "Settings: the pitch line (black or white) and the blobs (filled or hollow) are now chosen separately"
+  ]
+ },
+ {
   "v": 65,
   "d": "18 December",
   "t": [
