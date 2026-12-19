@@ -1,5 +1,16 @@
 [
  {
+  "v": 65,
+  "d": "18 December",
+  "t": [
+   "Match, timing: the take is now lined up on the notes themselves, where each one starts and where a phrase ends, as well as on changes of loudness. Before, two takes with little movement in their loudness were barely moved at all",
+   "Match, pitch: every matched blob takes the lead's pitch line as its own, moment by moment. At Pitch 100 the two takes have the same pitch at the same time; at 50 they meet half way. It is still an ordinary blob: drag it and the line goes with it, and Drift and Vibrato still shape it. Undo match on a blob gives its own line back",
+   "A take whose notes start where the lead's do is no longer turned away as not the same line because its tone is different",
+   "The strip under the roll is gone",
+   "The engine changed (61), so each track is read once more the first time it opens after this update"
+  ]
+ },
+ {
   "v": 64,
   "d": "18 December",
   "t": [
