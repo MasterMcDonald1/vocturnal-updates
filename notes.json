@@ -1,5 +1,13 @@
 [
  {
+  "v": 79,
+  "d": "19 December",
+  "t": [
+   "The track on screen now holds its sound twice, not five times, whenever nothing is being recorded or played in",
+   "With the new plugin (0.1.21): the cause of the freeze is fixed inside the plugin itself, and looks at your other tracks no longer carry their saved edits along each time"
+  ]
+ },
+ {
   "v": 78,
   "d": "19 December",
   "t": [
