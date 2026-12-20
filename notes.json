@@ -1,5 +1,14 @@
 [
  {
+  "v": 77,
+  "d": "19 December",
+  "t": [
+   "Tracks stay loaded: going between many tracks no longer loads a track again on every click",
+   "Other tracks are made ready in the background without starting over each time you do something, and once ready they open in a fraction of a second",
+   "A track that does have to be loaded shows its blobs straight away"
+  ]
+ },
+ {
   "v": 76,
   "d": "19 December",
   "t": [
