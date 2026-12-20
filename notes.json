@@ -1,5 +1,17 @@
 [
  {
+  "v": 81,
+  "d": "20 December",
+  "t": [
+   "Glide is now called Transition, and it follows one rule, measured against side-by-side bounces from Melodyne: each blob is a level, the join is a crossfade between the two levels, and the control sets how long the crossfade is. A dip between two blobs of one note shrinks where it stands. A flip into falsetto keeps its jump and is eased in and out",
+   "New: Smart transition. Hold a joint and scroll. It draws the join the rest of the way onto a clean line: straight between two blobs of one note, an even S between two notes. It also works with Transition left at natural. The amount shows beside the joint; a double-click on the joint or Reset clears it",
+   "Hold Shift while dragging a transition and it may reach across cuts, as long as the blobs beyond them touch and are the same note. Without Shift it stops at the ends of the two blobs it joins",
+   "Timing fix: drift, vibrato and transition edits were reaching the sound about 6 ms after the pitch they were shaped for. They now land in place. Tracks are read again once",
+   "Dragging a transition is steady through the percentages and no longer opens with a jump",
+   "The transition pointer is one thin line with an S in it"
+  ]
+ },
+ {
   "v": 80,
   "d": "20 December",
   "t": [
