@@ -1,5 +1,16 @@
 [
  {
+  "v": 80,
+  "d": "20 December",
+  "t": [
+   "Glide rebuilt. Slower draws the pitch line towards a straight path across the join, in proportion to the setting, and keeps a dip's shape and timing. Tighter only quickens the middle of a slide between two different notes and leaves the way in and the settle as sung; it no longer flattens a dip between two blobs of the same note",
+   "A change of time on one blob no longer re-makes the consonants and breaths in the rest of the phrase: they stay the recording's own, in place",
+   "A blob that is held and then falls away, or is slid into from far off, is now named and landed by its held part",
+   "Main tool: dragging a blob up or down moves its pitch wherever you hold it. Only a sideways drag from an end changes its length",
+   "Every track is read again once after this update"
+  ]
+ },
+ {
   "v": 79,
   "d": "19 December",
   "t": [
