@@ -1,5 +1,13 @@
 [
  {
+  "v": 78,
+  "d": "19 December",
+  "t": [
+   "Settings > Memory for loaded tracks: 1, 2 or 4 GB. More keeps more tracks ready to click; less leaves more memory for the rest of your session",
+   "A track that is kept loaded but not on screen takes about 40% less memory, so the same setting holds about two thirds more"
+  ]
+ },
+ {
   "v": 77,
   "d": "19 December",
   "t": [
