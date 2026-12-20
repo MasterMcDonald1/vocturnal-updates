@@ -1,5 +1,16 @@
 [
  {
+  "v": 76,
+  "d": "19 December",
+  "t": [
+   "Fixed: the DAW freezing for seconds or minutes at a time, worse the more you had edited, and the memory that went with it. Your projects are converted by themselves when a track is opened",
+   "One key for the whole song: found from all your tracks together, and the same on every track. Set the key yourself on any track and every track uses it from then on",
+   "Voiced consonants keep the blob's see-through colour and satin under their lines, in place of the black box",
+   "Unpitched sound (s, t, breaths) is drawn from a much finer reading of its level: it swells and fades as one shape, with no flat line and sudden box",
+   "Upright lines stand exactly the same distance apart at every zoom, and every line is equally sharp"
+  ]
+ },
+ {
   "v": 75,
   "d": "19 December",
   "t": [
