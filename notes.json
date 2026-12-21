@@ -1,5 +1,19 @@
 [
  {
+  "v": 83,
+  "d": "21 December",
+  "t": [
+   "The left bar is now in stages, in the order you work: Prepare (the singer, the key, how the take is read, Reset all edits), Tune (correction and Adapt), Match, Vowel and Tone (the EQ, Smart resonance, consonants and breath). Profile and Session are gone as tabs; everything they held is in these",
+   "The controls below the track list have their own button beside the track list button, off at first. The line between the track list and the controls can be pulled to give the track list more or less room",
+   "Tone: a new EQ. It runs edge to edge from 50 Hz, every band shows its own shape faintly in its own colour, and the chosen band is brighter, its dot ringed in white. Under the graph, the chosen band's settings are knobs: Thresh, Dyn, Gain, Q and Freq. Double-click a knob to type a value",
+   "Dyn: a band can now move by up to this much more while the level it sits on is over the threshold (down to duck, up to lift), on top of its Gain. Its reach shows beside its shape, and the curve, the Dyn ring and the Thresh ring move with the sound at the playhead. Thresh all the way up is Auto: the band finds its own threshold from the blob",
+   "Dynamic bands react faster and more cleanly: in about 10 ms, letting go quickly from a deep cut and gently near the top. As the whole take is known ahead, a cut starts just before the sound it answers",
+   "Right-click Freq to make a band follow a harmonic of the sung pitch; turning the knob then picks which (1 is the sung pitch). The top level number is the scale (3, 6, 12 or 30 dB). Smart, top right, finds the bands for the blob. Right-click the graph to clear them",
+   "A take now opens at one zoom, about 230 pixels a second and 20 a semitone, just before the first blob. The window's resize corner is back at the bottom right, and its sizes are wider",
+   "The colours lean a little more blue. Reach and Shift are gone from the top row"
+  ]
+ },
+ {
   "v": 82,
   "d": "20 December",
   "t": [
