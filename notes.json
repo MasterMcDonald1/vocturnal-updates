@@ -1,5 +1,17 @@
 [
  {
+  "v": 82,
+  "d": "20 December",
+  "t": [
+   "A new look: calmer blue-grey colours, soft shadows and a light sheen on the panels and buttons. Knobs are new too: a shaded centre inside a ring that fills with white for the amount",
+   "New: a Light look. Settings, Look: Dark or Light. It switches straight away. The vowel map and the Parts view stay dark in both, like a scope",
+   "Everything that is not editing is now in one bar on the left: the track list at the top, then Session, Contour, Vowel, Profile and Match. The bar and the note view run to the window's edges",
+   "The tools are in one row across the top, with the chosen tool's settings beside them",
+   "Ripple, Snap to key, Auto level, Join and Reset left the top row. They are in the blob's right-click menu, and their keys still work. Zoom in, Zoom out and Fit are on their keys and the wheel",
+   "Gone: the version tag beside the logo, the selection readout, the drawing on the waiting page, the second line under a track's name, and the Profile picture in the track list"
+  ]
+ },
+ {
   "v": 81,
   "d": "20 December",
   "t": [
