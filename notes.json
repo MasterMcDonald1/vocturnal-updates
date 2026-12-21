@@ -1,5 +1,17 @@
 [
  {
+  "v": 84,
+  "d": "21 December",
+  "t": [
+   "The key is back at the top of the Tune tab",
+   "Tone works on the whole vocal: with no blob selected, Smart finds the resonances that stay in the voice from note to note and adds them as bands, and Smart resonance (with Keep vowel, By harmonic, its knobs and Delta) works on every blob. A blob with its own Smart resonance keeps its own",
+   "Dyn and Thresh now work on the whole vocal. Before, they did nothing there. Their rings move with the sound at the playhead, as they do on a blob",
+   "A band that follows a harmonic is drawn where it is at the playhead, so you can see it follow",
+   "Right-click the graph, Clear bands, now clears the whole vocal too",
+   "Fix: EQ bands (on blobs and on the whole vocal) were not being kept when the session was saved. They are kept again"
+  ]
+ },
+ {
   "v": 83,
   "d": "21 December",
   "t": [
