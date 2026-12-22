@@ -1,5 +1,31 @@
 [
  {
+  "v": 87,
+  "d": "22 December",
+  "t": [
+   "Unpitched sound (s, sh, t) that belongs to a blob and touches it is now part of that blob: you pick, move and drag them together, the blob’s Level reaches it, and the Consonant level tool (in the Level menu) sets it on its own. Only sound that belongs to no blob can still be picked by itself",
+   "To separate them, click the line between the blob and its sound with the Split tool; click the dashed line to put it back",
+   "Transitions now work across that sound: from a blob into the sound that leads the next blob, and from a blob’s own trailing sound into the next blob. The sound itself keeps exactly its recorded pitch",
+   "Unpitched sound is filled like a blob, with the same faint fill and satin, its colour running in from the blob beside it"
+  ]
+ },
+ {
+  "v": 86,
+  "d": "22 December",
+  "t": [
+   "The transition curve is thinner (it grows to its old size when you point at it), a touch warmer yellow, and its vowel-coloured edge now shows properly in the plugin and in Light",
+   "The Transition tool no longer shows a line of values over the blobs: the tool bar has them",
+   "Light: the note rows are lighter, close to white and a pale blue, with about the same step between them as Melodyne’s. The pitch line’s outline is that pale blue instead of white, and the pitch line is slightly thinner in both looks",
+   "The transition curve is a little less steep at every setting between the two ends (and Smart transition aims for that same curve), with a short level stretch at each end",
+   "Blob ends and unpitched sound show their real level right to the edge, straight up and down, instead of being rounded off, so a blob that starts loud looks it. Where a blob runs into unpitched sound, the end of the blob is drawn from the same fine level reading, so the two meet cleanly",
+   "Unpitched sound (s, sh, t) between two blobs now goes with the blob it leads into when the blob before it fades out quietly and the next one starts at about its size; it is drawn on that blob’s row. Its quiet start stays with the fading blob before it, and the two are cut where the level begins to rise. This is worked out by itself for every such stretch",
+   "The end of a blob that runs into unpitched sound no longer swells from the loud sound after it: it is drawn from the same fine level reading as the unpitched sound",
+   "Shift while dragging a transition (Wide) works with the new transition: the reach runs across cuts into touching blobs on the same note, and the curve shows it",
+   "The vertical lines of the time grid are a little stronger",
+   "Voiced consonants inside a blob are marked with upright lines in the same colour as the blob’s outline, and where a blob runs straight into unpitched sound the edge between them is a thin line like the others"
+  ]
+ },
+ {
   "v": 85,
   "d": "22 December",
   "t": [
