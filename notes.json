@@ -1,5 +1,15 @@
 [
  {
+  "v": 85,
+  "d": "22 December",
+  "t": [
+   "Transition now uses the new transition equation, measured against Melodyne bounces of the same edits. It works on blobs you have also changed with Drift, Vibrato or Smart drift",
+   "With the Transition tool, every join shows its transition as a yellow S curve, edged in the colours of the vowels it crosses. Turn the transition up and the curve reaches further into both blobs; at −100% it is a straight step. Scroll towards Smart and the pitch line is pulled onto that curve: at 100% it follows the curve",
+   "Small pitch moves (half a semitone or less, pitch edits only) are now made from the recording itself instead of being rebuilt, so the voice, breath and grit stay exactly as sung. In a listening test this had none of the popping or unnatural top end of the old way",
+   "Larger moves, and anything with a vowel, formant, time, vibrato or EQ edit, use the engine as before"
+  ]
+ },
+ {
   "v": 84,
   "d": "21 December",
   "t": [
