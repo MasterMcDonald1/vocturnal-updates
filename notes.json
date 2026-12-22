@@ -1,5 +1,16 @@
 [
  {
+  "v": 89,
+  "d": "22 December",
+  "t": [
+   "The buttons, menus, sliders and Settings are the web view’s own again instead of copies the editor drew itself: the same look, and much lighter. Scrolling Settings no longer stutters and menus open faster. (The old way stays under Settings > For testers, for comparison.)",
+   "Moving the pointer over blobs, consonants and transition handles repaints only the part of the picture that changes, so it stays smooth on slower computers",
+   "Settings are in tabs: Editing, Look, Keys, Updates, Memory and For testers. Check for updates and what changed are on the Updates tab, which shows the newest three with Show more",
+   "Mac: with other tracks shown behind the one being edited, the picture stopped drawing partway (since editor 87). Fixed",
+   "Mac: a saved track opened again no longer makes half of its tuned audio again. The plugin hands the recording back alike to within the last bit of a few samples, which used to count as a different recording"
+  ]
+ },
+ {
   "v": 88,
   "d": "22 December",
   "t": [
