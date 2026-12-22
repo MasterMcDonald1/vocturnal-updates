@@ -1,5 +1,20 @@
 [
  {
+  "v": 88,
+  "d": "22 December",
+  "t": [
+   "Send feedback works on Windows: the editor now sends it itself. Only if that fails is the file kept on your computer, with its folder opened, as before",
+   "No values pop up beside a blob while you drag it. If you want them, Settings has “A short value beside a blob while you drag it”, which shows just the value (for example +3.0 dB, or C4 +12¢)",
+   "Where the transition curve crosses unpitched sound, its edge takes that sound’s own grey instead of a vowel colour",
+   "Smart transition has its own box beside Transition in the tool bar, and holding Alt (Option on a Mac) while dragging a transition sets Smart instead, for trackpads",
+   "The short level ends of the transition curve now shrink steadily from 0 % to nothing at −100 %, instead of vanishing at the last step",
+   "The update notes in the feedback sheet show the newest three, with Show more for the rest, so the sheet opens and scrolls faster",
+   "When the plugin reads audio again and it is the same singing moved earlier or later (a nudged clip, a moved region), the blobs and all their edits move with it instead of being read afresh; a copied section gets the same edits as the original",
+   "When audio is read again but it is the same singing in the same place (for example a warped clip that plays back very slightly differently each time), every blob and edit stays as it was",
+   "A consonant split from its blob with the Split tool can be set in level again by dragging or with the slider (its level went blank)"
+  ]
+ },
+ {
   "v": 87,
   "d": "22 December",
   "t": [
