@@ -1,5 +1,13 @@
 [
  {
+  "v": 96,
+  "d": "23 December",
+  "t": [
+   "The transition line also shows when you point at the end of a joined blob with the Transition tool, where the pointer changes, not only while you drag it",
+   "A connected version of the transition line: Settings, Look, Transitions. It has the same colours, border and shape as the dashes"
+  ]
+ },
+ {
   "v": 95,
   "d": "23 December",
   "t": [
