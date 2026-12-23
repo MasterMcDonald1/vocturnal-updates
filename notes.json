@@ -1,5 +1,32 @@
 [
  {
+  "v": 95,
+  "d": "23 December",
+  "t": [
+   "Transitions have a new look. Joined blobs carry a satin shading in their own vowel colours: the slower the transition, the further it reaches and the stronger it is. Drag a transition and a dashed line in the same colours shows its curve, packed when tight and stretched when slow",
+   "The yellow line is still there: Settings, Look, Transitions. There you can also swap the border colour of the dashes",
+   "Match lines up timing only for now. Pitch, vibrato, loudness, consonants and vowels are out of it while they are reworked. Projects you already matched keep every edit",
+   "Match's timing is rebuilt: it goes by the vowels, how they move into each other, the consonants, and where notes start, end and change",
+   "Sung starts, note ends and consonants now each land on the lead; a consonant is no longer moved as one block with the notes on both sides of it. A note ends where you hear it end, not where the last trace of pitch is",
+   "Parts of a take that are only moved now play as the recording itself, with each move a whole number of the voice's own cycles",
+   "Every timing edit, by hand too: a small change of length is no longer crammed into a few milliseconds, which chopped sounds between consonants, and a T, K or P is played once even in a mild stretch. Tracks with timing edits can sound slightly different, and each track is read once more when you open it",
+   "Where the lead is silent, the take stays where you sang it",
+   "Changing a blob's pitch after a match no longer keeps its timing from being matched again",
+   "A long song no longer holds up the window while it is matched",
+   "On a busy computer, a new track's voice was sometimes taken apart again the next time it was opened. It is kept now"
+  ]
+ },
+ {
+  "v": 94,
+  "d": "23 December",
+  "t": [
+   "With plugin level 25: audio you moved away or deleted is no longer heard where the track is empty now, its notes leave the window, and a new take is taken in from its very start",
+   "Manual tracking: in Settings, Editing, set New audio to Manual. Nothing is taken in until you click Capture and press play, and Capture turns off when the DAW stops. A yellow dot means the track has changed since you captured it. Alt-click captures every track",
+   "Edits come back with the audio: mute a vocal, move it, or swap in another take, and when the same singing plays again its notes return with every edit and cut, also after the project was closed",
+   "A clip nudged by a fraction of a second no longer puts the takes after it in the wrong place"
+  ]
+ },
+ {
   "v": 93,
   "d": "23 December",
   "t": [
