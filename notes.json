@@ -1,5 +1,16 @@
 [
  {
+  "v": 91,
+  "d": "23 December",
+  "t": [
+   "EQ: Smart is a toggle. On adds the bands it finds; off takes them away again, except any band you changed, which stays yours. On again adds only the rest, and a changed band you delete comes back",
+   "EQ: the circle shows only with the pointer on the curve itself, and is solid with a soft shadow",
+   "EQ: low and high cuts and shelves run on off the bottom of the graph instead of stopping at the floor",
+   "Tone analyser: a level starts falling as soon as it is no longer reached; the speed setting is how fast it falls to the floor",
+   "Windows: closing and opening the plugin window no longer starts the editor over (needs installer 0.1.23)"
+  ]
+ },
+ {
   "v": 90,
   "d": "22 December",
   "t": [
