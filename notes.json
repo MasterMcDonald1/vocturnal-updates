@@ -1,5 +1,15 @@
 [
  {
+  "v": 93,
+  "d": "23 December",
+  "t": [
+   "Opening a track for the first time: the notes appear as soon as the pitch is read, in about half the time. The voice is taken apart behind them; an edit made in that moment is rendered as soon as it is done",
+   "Reading the pitch is shared between the helper threads again, and no longer works the same thing out twice",
+   "The helpers start taking the voice apart while the reading is still finishing",
+   "The results are the same as before, number for number. Tracks opened before this update are read once more, because the engine changed"
+  ]
+ },
+ {
   "v": 92,
   "d": "23 December",
   "t": [
