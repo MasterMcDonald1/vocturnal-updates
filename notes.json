@@ -1,5 +1,13 @@
 [
  {
+  "v": 92,
+  "d": "23 December",
+  "t": [
+   "With plugin level 24: opening a track reads its audio about five times faster on Windows and ten times faster on the Mac, and the DAW no longer pauses while it does",
+   "Faster on both: the plugin hands the editor its audio without holding up recording or playback"
+  ]
+ },
+ {
   "v": 91,
   "d": "23 December",
   "t": [
