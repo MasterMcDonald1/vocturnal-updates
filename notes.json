@@ -1,5 +1,18 @@
 [
  {
+  "v": 90,
+  "d": "22 December",
+  "t": [
+   "Tone: Smart is now Smooth, with clearer names (Depth, Sensitivity, Moments, Speed, Width, Protect vowel, Follow harmonics). When it is off it takes one line",
+   "Every knob shows its name below and its value above only while you turn it, like the EQ",
+   "EQ: a circle follows the curve under the pointer, showing where a double-click puts a band and its shape: low cut under 100 Hz, bell up to 10 kHz, high shelf above. New bands start flat. No crosshair",
+   "EQ: the spectrum shows your bands’ effect as you change them, and a band that follows a harmonic shows its dynamic range in the right place",
+   "Settings > Look: the tone analyser’s speed (Very fast by default, a little smoother than before), resolution and tilt",
+   "Track list: showing a track’s blobs no longer selects it or makes its row shorter. The side panel can be pulled wider again",
+   "No hover highlights pop up while the window or the panels are being resized"
+  ]
+ },
+ {
   "v": 89,
   "d": "22 December",
   "t": [
