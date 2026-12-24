@@ -1,5 +1,17 @@
 [
  {
+  "v": 98,
+  "d": "24 December",
+  "t": [
+   "Every sung part gets its blob. Parts could show their pitch line with no blob over it, most often while a take was coming in, and capturing again did not help. Takes already saved that way are mended when you open them.",
+   "Two plugin windows showing the same track no longer undo each other's edits.",
+   "Correct leaves blobs you tuned by hand alone when several are corrected at once, and tells you how many. Do it again to include them.",
+   "Better key detection. It mixes up neighbouring keys far less, and names the relative key too, such as A major or F# minor.",
+   "A rough or breathy word could be read a fourth too high. Fixed for new takes; for one you already have, detect the word again.",
+   "Capture tells you when the audio was the same as before."
+  ]
+ },
+ {
   "v": 97,
   "d": "23 December",
   "t": [
