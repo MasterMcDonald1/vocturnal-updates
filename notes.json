@@ -1,5 +1,19 @@
 [
  {
+  "v": 97,
+  "d": "23 December",
+  "t": [
+   "Smart transition follows the drawn line in every phrase again. One stretched blob, an inner time point or an old setting anywhere in the phrase could make it miss by up to a semitone",
+   "Match places breaths: a breath between two blobs moves to where the lead breathes, instead of being stretched along with the space around it",
+   "Match can follow a lead that is split over several tracks: choose the first lead, then Add another lead, up to four. Each phrase follows the lead that sings it. Where two sing the same words the first one counts, and where they overlap the new phrase starts on time and the old one makes room",
+   "Match leaves a phrase where you sang it when the lead is silent there or sings something else, and says how many blobs that was. Before, its last words could be pulled towards the lead's next sound",
+   "Match stretches less at normal Tightness, so matched doubles sound more natural. The upper half of Tightness lines words up more strictly",
+   "You can pick a Profile before anything is recorded, and it stays picked when you record",
+   "The window no longer freezes after a long take when Save Files is on. The Prepare tab shows when it is reading a take or saving its recording",
+   "With plugin level 26: Ableton's VST3 shows your real track names, and double-click to play should keep working in Logic when the track is silent"
+  ]
+ },
+ {
   "v": 96,
   "d": "23 December",
   "t": [
