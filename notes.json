@@ -1,5 +1,14 @@
 [
  {
+  "v": 99,
+  "d": "25 December",
+  "t": [
+   "Some notes were read an octave too low. It was rare, and those notes now read at the right octave in new takes. For a take you already have, detect the note again.",
+   "A track keeps the Profile you chose for it. Going to another track and back could drop the choice. If one of your tracks has lost its Profile, choose it once more.",
+   "Timing edits keep consonants sharp every time. When you edited soon after opening a track, some could be stretched or doubled, and the track could sound slightly different the next time you opened it."
+  ]
+ },
+ {
   "v": 98,
   "d": "24 December",
   "t": [
